@@ -640,6 +640,13 @@ export default function Home() {
           >
             philipmuthangya@gmail.com →
           </a>
+          <br />
+          <a
+            href="https://fractional-it-services.vercel.app/"
+            className="mt-10 inline-block text-lg text-white underline underline-offset-8 transition hover:text-white/70"
+          >
+            Fractional IT Services →
+          </a>
         </div>
       </section>
 
