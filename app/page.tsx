@@ -5,6 +5,7 @@ type EngineeringProject = {
   description: string;
   stack: string[];
   status: string;
+  link?: { url: string; label: string };
 };
 
 const engineeringProjects: EngineeringProject[] = [
@@ -43,6 +44,29 @@ const engineeringProjects: EngineeringProject[] = [
       "A point-of-sale and business operations API covering inventory, sales, purchases and customer management, with token authentication and role-based permissions. A JavaScript/TypeScript dashboard is planned.",
     stack: ["Python", "Django REST Framework", "MySQL", "REST APIs"],
     status: "",
+  },
+  {
+    number: "05",
+    title: "AsiriaTech Website",
+    category: "WEB · SOFTWARE ENGINEERING",
+    description:
+      "Designed and built the AsiriaTech website to showcase its software products and engineering services, with dedicated pages for product details and client enquiries.",
+    stack: ["Next.js", "React", "TypeScript", "Cloudflare Pages"],
+    status: "Live website",
+    link: { url: "https://asiriatech.pages.dev/", label: "Visit AsiriaTech" },
+  },
+  {
+    number: "06",
+    title: "TillBridge",
+    category: "PAYMENTS · WOOCOMMERCE · API",
+    description:
+      "Built a WooCommerce plugin that integrates Safaricom Daraja to request M-PESA STK Push payments at checkout, handle payment callbacks, and support transaction tracking and reconciliation.",
+    stack: ["PHP", "WordPress", "WooCommerce", "Safaricom Daraja"],
+    status: "In development",
+    link: {
+      url: "https://asiriatech.pages.dev/products/tillbridge/",
+      label: "View TillBridge",
+    },
   },
 ];
 
@@ -286,12 +310,14 @@ export default function Home() {
                       ))}
                     </div>
 
-                    {/* <button
-                      className="mt-8 text-sm font-medium text-white/70 transition hover:text-white"
-                      type="button"
-                    >
-                      Case study coming soon →
-                    </button> */}
+                    {project.link && (
+                      <a
+                        className="mt-8 inline-block text-sm font-medium text-white/70 underline underline-offset-4 transition hover:text-white"
+                        href={project.link.url}
+                      >
+                        {project.link.label}
+                      </a>
+                    )}
                   </div>
                 </div>
               </article>
