@@ -47,16 +47,6 @@ const engineeringProjects: EngineeringProject[] = [
   },
   {
     number: "05",
-    title: "AsiriaTech Website",
-    category: "WEB · SOFTWARE ENGINEERING",
-    description:
-      "Designed and built the AsiriaTech website to showcase its software products and engineering services, with dedicated pages for product details and client enquiries.",
-    stack: ["Next.js", "React", "TypeScript", "Cloudflare Pages"],
-    status: "Live website",
-    link: { url: "https://asiriatech.pages.dev/", label: "Visit AsiriaTech" },
-  },
-  {
-    number: "06",
     title: "TillBridge",
     category: "PAYMENTS · WOOCOMMERCE · API",
     description:
@@ -71,6 +61,13 @@ const engineeringProjects: EngineeringProject[] = [
 ];
 
 const clientProjects = [
+  {
+    name: "AsiriaTech Website",
+    category: "SOFTWARE ENGINEERING",
+    description:
+      "Designed and built the AsiriaTech website to showcase its software products and engineering services, with dedicated pages for product details and client enquiries.",
+    url: "https://asiriatech.pages.dev/",
+  },
   {
     name: "Elite Tech Base",
     category: "E-COMMERCE",
